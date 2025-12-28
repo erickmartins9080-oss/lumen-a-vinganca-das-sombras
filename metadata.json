@@ -1,0 +1,7 @@
+{
+  "name": "Lumen: A Vingança das Sombras",
+  "description": "Um RPG de arcade 2D em pixel art onde um pássaro de luz busca vingança contra demônios em uma narrativa sombria e emocionante.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
